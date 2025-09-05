@@ -1,0 +1,259 @@
+/* Reset some default styles */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: 'Segoe UI', sans-serif;
+
+  line-height: 1.6;
+
+  background-color: #f4f4f4;
+
+  color: #333;
+
+}
+
+/* Header Styles */
+
+header {
+
+  background: #333;
+
+  color: #fff;
+
+  padding: 1rem 0;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+}
+
+.container {
+
+  width: 90%;
+
+  max-width: 1200px;
+
+  margin: auto;
+
+}
+
+.logo {
+
+  float: left;
+
+  font-size: 1.8rem;
+
+  font-weight: bold;
+
+}
+
+nav {
+
+  float: right;
+
+}
+
+.nav-links {
+
+  list-style: none;
+
+}
+
+.nav-links li {
+
+  display: inline;
+
+  margin-left: 20px;
+
+}
+
+.nav-links a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  background: linear-gradient(to right, #1c92d2, #f2fcfe);
+
+  color: #fff;
+
+  padding: 100px 0;
+
+  text-align: center;
+
+}
+
+.hero h2 {
+
+  font-size: 2.5rem;
+
+}
+
+.hero span {
+
+  color: #333;
+
+  font-weight: bold;
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  margin-top: 20px;
+
+  padding: 12px 24px;
+
+  background: #333;
+
+  color: #fff;
+
+  text-decoration: none;
+
+  border-radius: 5px;
+
+}
+
+.about, .projects, .contact {
+
+  padding: 80px 0;
+
+  background: #fff;
+
+  text-align: center;
+
+}
+
+.project-list {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 20px;
+
+  justify-content: center;
+
+}
+
+.project-card {
+
+  background: #eee;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  width: 300px;
+
+}
+
+form {
+
+  max-width: 500px;
+
+  margin: auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+form input, form textarea {
+
+  padding: 10px;
+
+  margin: 10px 0;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+form button {
+
+  padding: 12px;
+
+  background: #1c92d2;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+form button:hover {
+
+  background: #155a8a;
+
+}
+
+footer {
+
+  background: #333;
+
+  color: #fff;
+
+  padding: 20px 0;
+
+  text-align: center;
+
+  margin-top: 50px;
+
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  nav, .logo {
+
+    float: none;
+
+    text-align: center;
+
+  }
+
+  .nav-links li {
+
+    display: block;
+
+    margin: 10px 0;
+
+  }
+
+  .project-list {
+
+    flex-direction: column;
+
+  }
+
+}
